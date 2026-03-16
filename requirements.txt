@@ -1,0 +1,6 @@
+transformers
+torch
+wordfreq
+sentence-transformers
+scikit-learn
+streamlit
