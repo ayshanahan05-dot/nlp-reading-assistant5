@@ -3,4 +3,5 @@ torch
 wordfreq
 sentence-transformers
 scikit-learn
-streamlit
+flask
+pyphen
